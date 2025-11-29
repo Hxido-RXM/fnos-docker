@@ -1,0 +1,12 @@
+{
+    "docker-project":
+    {
+        "projects":
+        [
+            {
+                "name": "emby",
+                "path": "docker"
+            }
+        ]
+    }
+}

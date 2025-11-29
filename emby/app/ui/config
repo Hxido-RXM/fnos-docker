@@ -1,0 +1,13 @@
+{
+    ".url": {
+        "emby.Application": {
+        "title": "Emby",
+            "icon": "images/icon_{0}.png",
+            "type": "url",
+            "protocol": "http",
+            "port": "8096",
+            "url": "/",
+            "allUsers": true
+        }
+    }
+}

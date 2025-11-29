@@ -1,0 +1,20 @@
+services:
+ emby:
+   image: emby/embyserver:beta # 使用 Emby 官方镜像
+   container_name: emby # 容器名称
+   networks:
+      - trim-default
+   ports:
+     - "8096:8096" # 映射 HTTP 端口
+     - "8920:8920" # 映射 HTTPS 端口
+   volumes:
+     - /var/apps/emby/var/data:/config # 持久化配置文件
+     - /var/apps/emby/shares/Media/strm:/Media # 持久化媒体文件
+   environment:
+     - UID=0
+     - GID=0
+     - GIDLIST=0
+   restart: always # 自动重启容器（除非手动停止）
+networks:
+  trim-default:
+    external: true
